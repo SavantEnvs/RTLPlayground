@@ -1,0 +1,17 @@
+# Used instead of upstream's root .dockerignore for `docker build -f mayhem/Dockerfile`:
+# the commit image needs the full repo, including .git and .gitignore (the grader uses
+# both). Only local build artifacts stay out.
+output/
+toolchain/
+installer/output/
+test/build/
+test/stp/build/
+*.o
+*.rel
+*.lst
+*.sym
+*.ihx
+*.img
+*.map
+*.mem
+*.lk

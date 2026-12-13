@@ -1,0 +1,3 @@
+passwd abc
+hostname sw1
+mtu 1 9000

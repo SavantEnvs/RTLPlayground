@@ -1,0 +1,3 @@
+bw in 1 1000
+bw out 2 off
+storm 1 bc 100

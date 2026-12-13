@@ -1,0 +1,2 @@
+vlan 10 name test
+vlan 10 1,2t,3

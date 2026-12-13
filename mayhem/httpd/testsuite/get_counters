@@ -1,0 +1,4 @@
+GET /counters.json?port=3 HTTP/1.1
+Host: sw
+Cookie: session=0123456789ab
+

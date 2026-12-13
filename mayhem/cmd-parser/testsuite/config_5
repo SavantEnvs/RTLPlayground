@@ -1,0 +1,4 @@
+igmp on
+lacp 1 4,5
+stp on
+stp prio 4096

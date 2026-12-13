@@ -1,0 +1,2 @@
+GET /l2.json?idx=10 HTTP/1.1
+

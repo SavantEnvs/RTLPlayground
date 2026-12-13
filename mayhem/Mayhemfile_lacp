@@ -1,0 +1,9 @@
+project: savantenvs/RTLPlayground
+target: lacp
+cmds:
+  - cmd: /mayhem/fuzz_lacp
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lacp/testsuite
